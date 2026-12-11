@@ -47,6 +47,7 @@ flowchart TB
 
 | 文件路径 | 用途说明 |
 | :--- | :--- |
+| `docs/ARCHITECTURE_AND_LOOP.md` | **生产架构与三层自检闭环（核心）**：听觉先导（Music-First）、视觉圣经（Keyframe→I2V）、并行淘汰赛抽卡与独立 Critic 审片官机制 |
 | `docs/BEST_PRACTICES.md` | **核心方法论**：模型分工策略、画面审美红线、Lyria 3.5 配乐精剪逻辑、广电级混音参数与 Google Drive 持久化方案 |
 | `docs/QC_CHECKLIST.md` | **100 分验收清单与避坑手册**：涵盖视觉穿帮、音频幻觉、片尾截断、采样率异常等真实翻车案例与修复标准 |
 | `docs/AGENT_LOOP_PROMPT.md` | **全自动 Agent 编排提示词**：可直接复用给 AI Agent，要求它在无人干预下多轮自检返工，直到 100 分再交付 |
