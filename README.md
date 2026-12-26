@@ -1,5 +1,7 @@
 # Google Video Studio（谷歌生态精品 AI 视频全自动生产最佳实践）
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 > **核心目标**：既不为了省用量而牺牲质感，也不为了堆算力而盲目消耗；而是依托 **Google 生态（Colab GPU + Google Drive + Lyria 3.5 + Veo）** 与 **本机精工后期**，通过 **全自动「生成 → 逐帧目视质检 → 缺陷返工 → 终审封装」闭环（Agent Loop）**，在尽量无需人工介入的前提下，直接交付达到 **100/100 博物馆/纪录片级水准、可直接发布** 的短视频成片。
 
 ## 为什么需要这套工作流？
